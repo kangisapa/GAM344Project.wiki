@@ -21,7 +21,6 @@ Child: …
 Doctor: ...
 
 Child: Why did I come back?
-<img width="2048" height="2048" alt="Cutscene2_SB" src="https://github.com/user-attachments/assets/3049fa9c-f65b-4961-ae29-d0391e98cbc0" />
 
 Doctor: What do you mean?
 
@@ -80,3 +79,7 @@ Child: Okay… bye Doctor.
 Doctor: See you tomorrow afternoon, Timothy.
 
     Cutscene End
+
+    Storyboards
+
+<img width="2048" height="2048" alt="Cutscene2_SB" src="https://github.com/user-attachments/assets/3049fa9c-f65b-4961-ae29-d0391e98cbc0" />
