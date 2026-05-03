@@ -1,4 +1,4 @@
-Cutscene 2 Dialogue
+     Cutscene 2 Dialogue
 
 Doctor Wilson opens the hospital room door.
 
