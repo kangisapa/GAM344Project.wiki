@@ -1,6 +1,6 @@
      Cutscene 2 Dialogue
 
-Doctor Wilson opens the hospital room door.
+*Doctor Wilson opens the hospital room door.*
 
 Doctor: Hello Timothy, a nurse said you were asking for me?
 
@@ -40,7 +40,7 @@ Child: The needle one?
 
 Doctor: Yeah, you had one when you first came to visit us, remember?
 
-Child: … tearing up
+Child: … *tearing up*
 
 Doctor: I know it’s scary, but it’ll help you a lot.
 
@@ -50,7 +50,7 @@ Doctor: …
 
 Doctor: Do you know what an IV does?
 
-Child: sniff… No.
+Child: *sniff*… No.
 
 Doctor: An IV sends the medicine swimming up your arm and into your blood. It’s really strong too. If you want, we’ll even use the one with the butterfly on it so it won’t hurt at all.
 
