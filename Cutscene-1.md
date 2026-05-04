@@ -7,7 +7,7 @@ _Timothy sits in bed, pale, fidgeting with the blanket._
 Timothy:
 …Why am I here?
 
-Dr. Wilson stands nearby, holding a clipboard. Slight pause.
+_Dr. Wilson stands nearby, holding a clipboard. Slight pause._
 
 Dr. Wilson:
 Right… so.
@@ -30,7 +30,7 @@ Yeah. That’s part of it.
 Timothy:
 Are you gonna fix it?
 
-Dr. Wilson nods quickly—maybe a little too quickly.
+_Dr. Wilson nods quickly, maybe a little too quickly._
 
 Dr. Wilson:
 Yes. That’s what we’re going to do.
@@ -51,7 +51,7 @@ Yeah. It helps the medicine get where it needs to go.
 Timothy:
 Then I’ll get better?
 
-Small pause. Dr. Wilson softens his tone.
+_Small pause. Dr. Wilson softens his tone._
 
 Dr. Wilson:
 You will.
@@ -79,7 +79,7 @@ Like bad stuff?
 Dr. Wilson:
 …Yeah. Like that.
 
-Timothy looks toward the wall at the fish decorations.
+_Timothy looks toward the wall at the fish decorations._
 
 Timothy:
 Like those?
@@ -92,7 +92,7 @@ Those are supposed to be there.
 Timothy:
 Not the weird ones.
 
-Dr. Wilson doesn’t see anything unusual.
+_Dr. Wilson doesn’t see anything unusual._
 
 Dr. Wilson:
 …Right.
@@ -106,16 +106,16 @@ Okay… bye.
 Dr. Wilson:
 I’ll check on you tomorrow.
 
-Dr. Wilson exits. Door closes softly.
+_Dr. Wilson exits. Door closes softly._
 
-Silence. The monitor beeping continues.
+_Silence. The monitor beeping continues._
 
-Timothy stares at the wall.
+_Timothy stares at the wall._
 
 Timothy (quietly):
 …Bad stuff…
 
-The fish decorations begin to shift slightly.
+_The fish decorations begin to shift slightly._
 
 Timothy (whisper):
 …I’ll fix it.
