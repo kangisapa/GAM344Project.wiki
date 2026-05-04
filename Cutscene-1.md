@@ -1,8 +1,8 @@
-# Cutscene 1 dialogue and storyboards.
+> Cutscene 1 dialogue and storyboards.
 
-Scene opens in a dim hospital room. Soft beeping. Nautical wall decorations—fish, waves. A parent is asleep in a chair.
+_Scene opens in a dim hospital room. Soft beeping. Nautical wall decorations—fish, waves. A parent is asleep in a chair._
 
-Timothy sits in bed, pale, fidgeting with the blanket.
+_Timothy sits in bed, pale, fidgeting with the blanket._
 
 Timothy:
 …Why am I here?
