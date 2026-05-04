@@ -1,4 +1,4 @@
-Cutscene 1 dialogue and storyboards.
+# Cutscene 1 dialogue and storyboards.
 
 Scene opens in a dim hospital room. Soft beeping. Nautical wall decorations—fish, waves. A parent is asleep in a chair.
 
