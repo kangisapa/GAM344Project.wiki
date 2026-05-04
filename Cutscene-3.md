@@ -1,1 +1,1 @@
-Cutscene 3 dialogue:
+ Cutscene 3 Dialogue
