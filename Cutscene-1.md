@@ -57,8 +57,6 @@ Dr. Wilson:
 You will.
 It just… might take a little time.
 
-👉 (This line is KEY—it directly sets up Cutscene 2)
-
 Timothy:
 Do I have to stay here?
 
