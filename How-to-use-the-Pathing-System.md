@@ -1,6 +1,8 @@
 # This is an overview of how to use the pathing system.
 
-All creeps in the game follow a spline, which is a sort of line that goes between mutliple points from a starting poing and an ending point. Unity calls these points knots. To create the splines for the map do the following:
+All creeps in the game follow a spline, which is a sort of line that goes between mutliple points from a starting poing and an ending point. Unity calls these points knots. 
+
+To create the splines for the map do the following:
   <br/>1. Select the path object in the game heiarchy<br/>
 <img width="186" height="177" alt="image" src="https://github.com/user-attachments/assets/f7148eee-4445-415b-a600-851b804d5720" />
   <br/>2. In the inspector window, click on the little "+" icon to create a new spline. (a path that the creep can follow). Make sure to also have the spline tool selected to easily modify the splines in the scene.<br/>
