@@ -21,7 +21,7 @@
 * HP: 3
 * Speed: 1x
 * Range: ~3-4 in
-* Special Attributes: Slows towers in it's vicinity. Stingray is immune.
+* Special Attributes: Slows towers in its vicinity. Stingray is immune.
 * Visual Notes: TBD
 
 ***
