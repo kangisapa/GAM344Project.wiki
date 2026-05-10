@@ -17,7 +17,7 @@ All values are subject to change pending discussion about game economy and balan
 * Damage: 2
 * Range 2 in
 * Atk Speed: 3x
-* Special Attributes: Close range, fast attacking tower.
+* Special Attributes: Close range, fast attacking tower. **Immune to Slowing Creep.**
 * Visual Notes: A stingray with an IV Needle replacing it's stinger. Is coiled like a snake, which then unfolds and thrusts forward for the attack animation.
 
 ***
