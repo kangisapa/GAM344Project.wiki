@@ -1,3 +1,4 @@
+## Introduction
 The current wave/map system gives designers a very large variety of controls to set up a level and wave overall.
 <img width="530" height="640" alt="image" src="https://github.com/user-attachments/assets/5e417b9d-7055-4634-b001-03bd88715dcf" />
 
@@ -13,7 +14,7 @@ Starting currency should never be less than the cheapest tower that isn't dispos
 
 Moving down a bit is the tower and creep key lists. These lists tell our master controller (aka. the game manager) what towers the player will have available and the creeps that are spawnable. The names to list here can be found at the top of the inspector for a data asset. the photo below shows an example using the basic tower.
 <img width="527" height="334" alt="image" src="https://github.com/user-attachments/assets/0d960f69-9b25-4a9b-b71e-9f83126681d1" />
-
+## Path list setup
 At this point, the player's starting health, currency, the creeps/towers we want to use, and [all the paths segments/splines should be created](https://github.com/kangisapa/GAM344Project/wiki/How-to-use-the-Pathing-System) at this point. Next, we want to define in our master controller the paths that a creep can take. An overall path is from start to finish what the creep follows. To define a path, press the plus button to create a new path.
 
 <img width="527" height="75" alt="image" src="https://github.com/user-attachments/assets/43c69ecd-1672-41eb-b28a-11651c29a63b" />
@@ -22,12 +23,14 @@ Then simply list out the spline indexes in order, with a comma (',') inbetween e
 
 <img width="529" height="93" alt="image" src="https://github.com/user-attachments/assets/612b6950-2a63-4f17-a65b-85ab0c53ef5d" />
 
+## Creep Spawn setup
 Now, before we can start making our waves, let's make sure that we tell the master controller where we want the waves to start on our Map. The spot the waves start should be somewhere on spline 0, which you can find on the path object's spline container. To mark the spot, simply move the "CreepSpawnLocationApprox" to the location on spline 0 where you want the creeps to start. If there isn't a spawn location object, drag one out from the inspector in the prefabs folder.
 
 <img width="109" height="139" alt="image" src="https://github.com/user-attachments/assets/39269764-372a-47b0-8328-1ee21f1bf325" />
 
 <img width="808" height="415" alt="image" src="https://github.com/user-attachments/assets/86ccfae4-d483-42b2-8282-c4ab91b1c1d7" />
 
+## Wave Setup
 Now that we have our paths defined, we can start creating waves. First you press the plus button under the waves to create a new wave.
 
 <img width="529" height="70" alt="image" src="https://github.com/user-attachments/assets/c516d3fb-c597-4670-b755-3d1097da351a" />
