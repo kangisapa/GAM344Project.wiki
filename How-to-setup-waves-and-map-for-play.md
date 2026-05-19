@@ -22,6 +22,12 @@ Then simply list out the spline indexes in order, with a comma (',') inbetween e
 
 <img width="529" height="93" alt="image" src="https://github.com/user-attachments/assets/612b6950-2a63-4f17-a65b-85ab0c53ef5d" />
 
+Now, before we can start making our waves, let's make sure that we tell the master controller where we want the waves to start on our Map. The spot the waves start should be somewhere on spline 0, which you can find on the path object's spline container. To mark the spot, simply move the "CreepSpawnLocationApprox" to the location on spline 0 where you want the creeps to start. If there isn't a spawn location object, drag one out from the inspector in the prefabs folder.
+
+<img width="109" height="139" alt="image" src="https://github.com/user-attachments/assets/39269764-372a-47b0-8328-1ee21f1bf325" />
+
+<img width="808" height="415" alt="image" src="https://github.com/user-attachments/assets/86ccfae4-d483-42b2-8282-c4ab91b1c1d7" />
+
 Now that we have our paths defined, we can start creating waves. First you press the plus button under the waves to create a new wave.
 
 <img width="529" height="70" alt="image" src="https://github.com/user-attachments/assets/c516d3fb-c597-4670-b755-3d1097da351a" />
