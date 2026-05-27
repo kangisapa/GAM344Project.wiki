@@ -12,13 +12,18 @@ Child:  …
 
 Doctor: Are you feeling alright? You pressed your call button.
 
-Child: I’m okay but kinda tired.
+[CHOICE 1: SLOW] Child: I feel really sleepy.
+[CHOICE 2: HARM] Child: My head really hurts.
 
-Doctor: Okay, well, did you want to ask a question?
+Doctor: I'll tell the nurses, they'll help you with that. A lot of people feel that way during treatment, so there's no need to worry.
+
+Child: ...
+
+Doctor: Did you have another question?
 
 Child: …
 
-Doctor: ...
+Doctor: You can ask anything, it's okay.
 
 Child: Why did I come back?
 
