@@ -13,6 +13,7 @@ Child:  …
 Doctor: Are you feeling alright? You pressed your call button.
 
 [CHOICE 1: SLOW] Child: I feel really sleepy.
+
 [CHOICE 2: HARM] Child: My head really hurts.
 
 Doctor: I'll tell the nurses, they'll help you with that. A lot of people feel that way during treatment, so there's no need to worry.
