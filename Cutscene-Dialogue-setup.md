@@ -47,3 +47,4 @@ do not change how these fields are filled out.
 
 if you are creating a completely new scene and using the "cutsceneUI" as a prefab make sure you fill these fields as seen in the image above.
 it shouldn't break too much if you dont but things may not be exactly how you want them.
+
