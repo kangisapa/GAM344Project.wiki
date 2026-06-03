@@ -48,3 +48,11 @@ do not change how these fields are filled out.
 if you are creating a completely new scene and using the "cutsceneUI" as a prefab make sure you fill these fields as seen in the image above.
 it shouldn't break too much if you dont but things may not be exactly how you want them.
 
+
+# Additional Functionality added 6/2/2026 (Font Change)
+Right under the "Whos Talking" dropdown, is yet another dropdown. This one however, contains a list of different font types corresponding to the default options on a TMpro text box.
+<img width="397" height="39" alt="image" src="https://github.com/user-attachments/assets/9def8ee8-85f6-47d0-a3eb-c279658dcd43" />
+
+<img width="417" height="343" alt="Screenshot 2026-06-02 192941" src="https://github.com/user-attachments/assets/a61bc7df-0bde-4e7d-ab64-c2e8562a2399" />
+
+choosing any of these options will change the line typed in the "Dialogue" section to be the users desired font style when it is typed out during the games runtime. Alternatively if you choose "None" in the dropdown it will set the font style to be typed out as the default font style.
